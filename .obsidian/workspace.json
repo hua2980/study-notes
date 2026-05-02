@@ -1,0 +1,234 @@
+{
+  "main": {
+    "id": "ee9f396267612ff3",
+    "type": "split",
+    "children": [
+      {
+        "id": "d83f0a9ec61a0ca0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6ea385ad67bf30bc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "dynamic/notes/Harness Engineering学习笔记.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Harness Engineering学习笔记"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0f699709bb80e932",
+    "type": "split",
+    "children": [
+      {
+        "id": "2cdb30132fb89435",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0ea6da9569cd91d6",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "27798b1f11d5a97c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ca6be11d43d2996f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 514.5
+  },
+  "right": {
+    "id": "e451778bedb1c144",
+    "type": "split",
+    "children": [
+      {
+        "id": "3fc5c656f27966d6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "47f0e8cc384b9704",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "371de09c93cad218",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "acf2634e6e7086a7",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "5bc8524a0d5e4a97",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "9371a424afe67493",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "6ea385ad67bf30bc",
+  "lastOpenFiles": [
+    "templates/daily.md",
+    "dynamic/daily/Untitled.md",
+    "README.md",
+    "未命名.md",
+    "dynamic/daily/未命名.md",
+    "dynamic/notes/Harness Engineering学习笔记.md",
+    "templates/note.md",
+    "templates/static.md",
+    "static/工具与开发/Docker.md",
+    "dynamic/notes",
+    "dynamic/daily",
+    "templates/dynamic.md",
+    "static/Java/_index.md",
+    "static/Java/Java IO.md",
+    "static/Java/《Effective-Java第三版》读书笔记1.md",
+    "INDEX.md",
+    "dynamic/Harness Engineering学习笔记.md",
+    "dynamic/2026-05-01.md",
+    "static/工具与开发/_index.md",
+    "static/操作系统/_index.md",
+    "static/操作系统/Linux.md",
+    "static/工具与开发/正则表达式.md",
+    "static/工具与开发/构建工具.md",
+    "static/工具与开发/Git.md",
+    "未命名.base",
+    "static/设计模式/设计模式 - 单例.md",
+    "static/设计模式/_index.md",
+    "static/Java/Java并发问题整理.md",
+    "static/assets/a78360215a39442729d9955146edcfdf.png",
+    "static/assets/2",
+    "static/assets/a7c9c5b79bd74da463d03b1d02ea62d1.png",
+    "static/assets/486fca9aaafb3b2c0b114a85940e70c3.png",
+    "static/assets/f752a785530f716838070ff93c637517.png",
+    "static/assets/0e3c0b88231ee32ab58edd4370b78875.png",
+    "static/assets/28c252d229cc56a7a094a72eb13e98be.png",
+    "static/assets/e179ce1219ebc00b29bb26f9296341af.png",
+    "static/分布式与大数据/Flink学习笔记~.md",
+    "static/assets/34028391.png",
+    "static/assets/a733265c5465e6b04d31b3311b017314.png",
+    "static/assets/20201009155748681.png",
+    "Untitled.canvas",
+    "static/Java/Netty网络编程/assets",
+    "static/Java/Netty网络编程/img",
+    "static/Java/Netty网络编程",
+    "static/pics",
+    "static/assets/551-20240902160658941",
+    "static/assets/640"
+  ]
+}
